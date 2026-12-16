@@ -1,0 +1,2 @@
+# Python 3.10+; mo phong, thong ke va bieu do chi dung thu vien chuan.
+# Khong can pip install cho che do mac dinh.
