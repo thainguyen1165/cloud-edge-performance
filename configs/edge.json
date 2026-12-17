@@ -1,0 +1,12 @@
+{
+  "name": "edge",
+  "links": [
+    {"name": "access", "latency_ms": 2, "bandwidth_mbps": 20, "queue_frames": 64}
+  ],
+  "ai": {"mode": "simulated", "processing_ms": 10, "workers": 1},
+  "workload": {
+    "clients": 1, "requests": 48, "warmup_requests": 5,
+    "payload_bytes": 32768, "window": 32,
+    "rate_rps": 20, "timeout_s": 15, "deadline_ms": 100
+  }
+}
