@@ -1,0 +1,23 @@
+{
+  "source_checkpoint": "C:\\Users\\nguye\\Lab\\checkpoints\\baseline_cnn.pt",
+  "checkpoint_sha256": "6bd0537d91deda3316d2cfc14ccab146a2d0cbe0c4b4fc57374812c9448ff876",
+  "onnx_sha256": "4d600c6e31270c97a8102fbdd0ab763a1d06335978b76dc5789c10faee9d4cfe",
+  "preprocessing": "uint8 / 255; shape [1,1,28,28]; no mean/std normalization",
+  "evaluation": {
+    "dataset": "MNIST test",
+    "samples": 10000,
+    "correct": 9902,
+    "accuracy_percent": 99.02
+  },
+  "export_parity": {
+    "samples": 128,
+    "prediction_matches": 128,
+    "max_absolute_logit_error": 5.7220458984375e-06
+  },
+  "versions": {
+    "torch": "2.14.1+cu126",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6"
+  }
+}

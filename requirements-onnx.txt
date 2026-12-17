@@ -1,0 +1,3 @@
+# Phien ban da kiem thu voi model MNIST kem theo, Python 3.11 Windows.
+numpy==2.4.6
+onnxruntime==1.32.0
